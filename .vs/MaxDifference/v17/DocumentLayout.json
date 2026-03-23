@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sheha\\OneDrive\\Desktop\\[243] MaxDifference\\[TEMPLATE]\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|MaxDifference\\MaxDifference.csproj|c:\\users\\sheha\\onedrive\\desktop\\[243] maxdifference\\[template]\\maxdifference\\problem_class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|MaxDifference\\MaxDifference.csproj|solutionrelative:maxdifference\\problem_class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\Algo\\Assignment\\MaxDifferenceAssignment\\[SOLUTION]\\PROBLEM_NAME\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|MaxDifference\\MaxDifference.csproj|C:\\Users\\sheha\\OneDrive\\Desktop\\[243] MaxDifference\\[TEMPLATE]\\maxdifference\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|MaxDifference\\MaxDifference.csproj|solutionrelative:maxdifference\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\Algo\\Assignment\\MaxDifferenceAssignment\\[SOLUTION]\\PROBLEM_NAME\\MaxDifference_CLASS.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PROBLEM_CLASS.cs",
+              "DocumentMoniker": "C:\\Users\\sheha\\OneDrive\\Desktop\\[243] MaxDifference\\[TEMPLATE]\\MaxDifference\\PROBLEM_CLASS.cs",
+              "RelativeDocumentMoniker": "MaxDifference\\PROBLEM_CLASS.cs",
+              "ToolTip": "C:\\Users\\sheha\\OneDrive\\Desktop\\[243] MaxDifference\\[TEMPLATE]\\MaxDifference\\PROBLEM_CLASS.cs",
+              "RelativeToolTip": "MaxDifference\\PROBLEM_CLASS.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAQwHYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:56:02.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sheha\\OneDrive\\Desktop\\[243] MaxDifference\\[TEMPLATE]\\MaxDifference\\Program.cs",
+              "RelativeDocumentMoniker": "MaxDifference\\Program.cs",
+              "ToolTip": "C:\\Users\\sheha\\OneDrive\\Desktop\\[243] MaxDifference\\[TEMPLATE]\\MaxDifference\\Program.cs",
+              "RelativeToolTip": "MaxDifference\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:55:38.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Algo\\Assignment\\MaxDifferenceAssignment\\[SOLUTION]\\PROBLEM_NAME\\Program.cs",
+              "ToolTip": "G:\\Algo\\Assignment\\MaxDifferenceAssignment\\[SOLUTION]\\PROBLEM_NAME\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-24T18:58:36.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MaxDifference_CLASS.cs",
+              "DocumentMoniker": "G:\\Algo\\Assignment\\MaxDifferenceAssignment\\[SOLUTION]\\PROBLEM_NAME\\MaxDifference_CLASS.cs",
+              "ToolTip": "G:\\Algo\\Assignment\\MaxDifferenceAssignment\\[SOLUTION]\\PROBLEM_NAME\\MaxDifference_CLASS.cs",
+              "ViewState": "AQIAABoAAAAgZmZmZmYqwFEAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-24T15:54:22.269Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
